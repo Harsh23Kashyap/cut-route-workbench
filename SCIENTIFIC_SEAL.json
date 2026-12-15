@@ -23,5 +23,7 @@
   "annotation-amended-execution/independent-validation.json": "24332b523e283f26258c580fcaa08b14a98559a0211a2a0d6eb861348aea43e9",
   "annotation-amended-execution/execution-status.json": "425de2263ef3abf8723925b4fd71114b3e8f84befa44de90cea0d22010d1a200",
   "annotation-amended-execution/prior-prefix-comparison.json": "a78e5b140a22d9bc9852fd7c9f1efbcbf43dae252c292093239e888e0deb8174",
-  "annotation-amended-execution/control-summary.json": "a58dbf493d8da3544f0deb25eeb307c576b63eca10a91e0ff19a54e96bbc26bf"
+  "annotation-amended-execution/control-summary.json": "a58dbf493d8da3544f0deb25eeb307c576b63eca10a91e0ff19a54e96bbc26bf",
+  "PORTABILITY.json": "d98897cf29dcfe233ba63b914efd1b876e9db75a57ad360286b718f435774b7b",
+  "FIRST_LINUX_REPRODUCTION.json": "98a21fcc5bd56080a7c4aa7840037f2782a2e638083602cc17dd570cef5eb4d4"
 }

@@ -1,0 +1,15 @@
+{
+  "first_linux_head": "c86f1d16a319caba882bfce677eb9a40d96c01f6",
+  "first_linux_run": 49448689201,
+  "first_linux_artifact": 16837407209,
+  "independent_fresh_validation": "passed",
+  "cases": 140,
+  "routings": 700,
+  "exact_weighted_graphs_equal": 140,
+  "selected_arm_partitions_equal": 700,
+  "routing_costs_equal": 700,
+  "routed_qasm_hashes_equal": 160,
+  "complete_case_records_equal": 32,
+  "primary_and_secondary_summaries_equal": true,
+  "qualification": "Cost and exact graph agreement do not imply identical circuit bodies or full case records. Cause of hash/record differences is not established."
+}

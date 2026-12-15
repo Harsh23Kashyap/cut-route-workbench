@@ -1,0 +1,5218 @@
+{
+  "state": "fresh_independent_validation_passed_comparison_recorded",
+  "complete_records_equal": 32,
+  "exact_graphs_equal": 140,
+  "routed_hashes_equal": 160,
+  "fresh_validation": {
+    "state": "passed",
+    "cases": 140,
+    "saved_routings_independently_checked": 700,
+    "feasible_partitions_independently_enumerated": 100416,
+    "summary": {
+      "tight": {
+        "circuits": 70,
+        "mean_fractional_cz_equivalent_reduction": 0.028911864278011876,
+        "exact_mean": "182468413425392207/6311195005303188000",
+        "counts": {
+          "tied": 47,
+          "improved": 19,
+          "regressed": 4
+        }
+      },
+      "loose": {
+        "circuits": 70,
+        "mean_fractional_cz_equivalent_reduction": 0.004484713416882042,
+        "exact_mean": "180784697086932012118823841/40311315413465370003719990000",
+        "counts": {
+          "tied": 49,
+          "improved": 14,
+          "regressed": 7
+        }
+      }
+    },
+    "scope": "Finite partition and abstract symbolic SWAP-routing audit. Not full Atomique or physical fidelity."
+  },
+  "comparison": [
+    {
+      "case": "000-tight",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "000-loose",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "001-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 64,
+          "fresh_cost": 64,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 64,
+          "fresh_cost": 64,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 64,
+          "fresh_cost": 64,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 64,
+          "fresh_cost": 64,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 64,
+          "fresh_cost": 64,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "001-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 64,
+          "fresh_cost": 64,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 64,
+          "fresh_cost": 64,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 64,
+          "fresh_cost": 64,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 64,
+          "fresh_cost": 64,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 64,
+          "fresh_cost": 64,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "002-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 125,
+          "fresh_cost": 125,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 122,
+          "fresh_cost": 122,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 122,
+          "fresh_cost": 122,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 119,
+          "fresh_cost": 119,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 125,
+          "fresh_cost": 125,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "002-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 119,
+          "fresh_cost": 119,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 125,
+          "fresh_cost": 125,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 119,
+          "fresh_cost": 119,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 116,
+          "fresh_cost": 116,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 116,
+          "fresh_cost": 116,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "003-tight",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 58,
+          "fresh_cost": 58,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 58,
+          "fresh_cost": 58,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 52,
+          "fresh_cost": 52,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 52,
+          "fresh_cost": 52,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 52,
+          "fresh_cost": 52,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "003-loose",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 52,
+          "fresh_cost": 52,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 52,
+          "fresh_cost": 52,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 52,
+          "fresh_cost": 52,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 52,
+          "fresh_cost": 52,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 52,
+          "fresh_cost": 52,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "004-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "004-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "005-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 929,
+          "fresh_cost": 929,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 929,
+          "fresh_cost": 929,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 929,
+          "fresh_cost": 929,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 926,
+          "fresh_cost": 926,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 926,
+          "fresh_cost": 926,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "005-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 932,
+          "fresh_cost": 932,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 932,
+          "fresh_cost": 932,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 926,
+          "fresh_cost": 926,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 926,
+          "fresh_cost": 926,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 929,
+          "fresh_cost": 929,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "006-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "006-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "007-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 32,
+          "fresh_cost": 32,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 32,
+          "fresh_cost": 32,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 32,
+          "fresh_cost": 32,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 32,
+          "fresh_cost": 32,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 29,
+          "fresh_cost": 29,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "007-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 32,
+          "fresh_cost": 32,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 32,
+          "fresh_cost": 32,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 38,
+          "fresh_cost": 38,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 32,
+          "fresh_cost": 32,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 32,
+          "fresh_cost": 32,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "008-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 50,
+          "fresh_cost": 50,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 50,
+          "fresh_cost": 50,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 50,
+          "fresh_cost": 50,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 50,
+          "fresh_cost": 50,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 47,
+          "fresh_cost": 47,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "008-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 50,
+          "fresh_cost": 50,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 47,
+          "fresh_cost": 47,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 47,
+          "fresh_cost": 47,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 47,
+          "fresh_cost": 47,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 47,
+          "fresh_cost": 47,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "009-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 57,
+          "fresh_cost": 57,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 57,
+          "fresh_cost": 57,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 57,
+          "fresh_cost": 57,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 54,
+          "fresh_cost": 54,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 54,
+          "fresh_cost": 54,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "009-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 60,
+          "fresh_cost": 60,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 60,
+          "fresh_cost": 60,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 54,
+          "fresh_cost": 54,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 54,
+          "fresh_cost": 54,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 57,
+          "fresh_cost": 57,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "010-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 57,
+          "fresh_cost": 57,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 57,
+          "fresh_cost": 57,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 48,
+          "fresh_cost": 48,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "010-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 48,
+          "fresh_cost": 48,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 48,
+          "fresh_cost": 48,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "011-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 56,
+          "fresh_cost": 56,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 50,
+          "fresh_cost": 50,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 56,
+          "fresh_cost": 56,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 50,
+          "fresh_cost": 50,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 56,
+          "fresh_cost": 56,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "011-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 56,
+          "fresh_cost": 56,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 50,
+          "fresh_cost": 50,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 53,
+          "fresh_cost": 53,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 56,
+          "fresh_cost": 56,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 59,
+          "fresh_cost": 59,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "012-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 43,
+          "fresh_cost": 43,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 43,
+          "fresh_cost": 43,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 46,
+          "fresh_cost": 46,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 46,
+          "fresh_cost": 46,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 46,
+          "fresh_cost": 46,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "012-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 52,
+          "fresh_cost": 52,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 49,
+          "fresh_cost": 49,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 43,
+          "fresh_cost": 43,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 46,
+          "fresh_cost": 46,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 43,
+          "fresh_cost": 43,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "013-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 53,
+          "fresh_cost": 53,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 53,
+          "fresh_cost": 53,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 53,
+          "fresh_cost": 53,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 53,
+          "fresh_cost": 53,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 53,
+          "fresh_cost": 53,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "013-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 56,
+          "fresh_cost": 56,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 53,
+          "fresh_cost": 53,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 53,
+          "fresh_cost": 53,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 53,
+          "fresh_cost": 53,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 53,
+          "fresh_cost": 53,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "014-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "014-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 54,
+          "fresh_cost": 54,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 57,
+          "fresh_cost": 57,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 51,
+          "fresh_cost": 51,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "015-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 43,
+          "fresh_cost": 43,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 43,
+          "fresh_cost": 43,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 43,
+          "fresh_cost": 43,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 43,
+          "fresh_cost": 43,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 43,
+          "fresh_cost": 43,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "015-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 46,
+          "fresh_cost": 46,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 43,
+          "fresh_cost": 43,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 43,
+          "fresh_cost": 43,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 43,
+          "fresh_cost": 43,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 43,
+          "fresh_cost": 43,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "016-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 9,
+          "fresh_cost": 9,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 9,
+          "fresh_cost": 9,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 9,
+          "fresh_cost": 9,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 9,
+          "fresh_cost": 9,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 9,
+          "fresh_cost": 9,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "016-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 9,
+          "fresh_cost": 9,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 9,
+          "fresh_cost": 9,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 9,
+          "fresh_cost": 9,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 9,
+          "fresh_cost": 9,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 9,
+          "fresh_cost": 9,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "017-tight",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "017-loose",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "018-tight",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "018-loose",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "019-tight",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "019-loose",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "020-tight",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "020-loose",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "021-tight",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "021-loose",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "022-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "022-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "023-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 9,
+          "fresh_cost": 9,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 9,
+          "fresh_cost": 9,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 9,
+          "fresh_cost": 9,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 9,
+          "fresh_cost": 9,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 9,
+          "fresh_cost": 9,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "023-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 9,
+          "fresh_cost": 9,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 9,
+          "fresh_cost": 9,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 9,
+          "fresh_cost": 9,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 9,
+          "fresh_cost": 9,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 9,
+          "fresh_cost": 9,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "024-tight",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "024-loose",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 10,
+          "fresh_cost": 10,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "025-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "025-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "026-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 104,
+          "fresh_cost": 104,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 107,
+          "fresh_cost": 107,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 95,
+          "fresh_cost": 95,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 98,
+          "fresh_cost": 98,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 98,
+          "fresh_cost": 98,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "026-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 104,
+          "fresh_cost": 104,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 104,
+          "fresh_cost": 104,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 98,
+          "fresh_cost": 98,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 101,
+          "fresh_cost": 101,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 95,
+          "fresh_cost": 95,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "027-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 103,
+          "fresh_cost": 103,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 100,
+          "fresh_cost": 100,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 100,
+          "fresh_cost": 100,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 100,
+          "fresh_cost": 100,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 106,
+          "fresh_cost": 106,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "027-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 106,
+          "fresh_cost": 106,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 103,
+          "fresh_cost": 103,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 100,
+          "fresh_cost": 100,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 100,
+          "fresh_cost": 100,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 100,
+          "fresh_cost": 100,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "028-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 104,
+          "fresh_cost": 104,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 104,
+          "fresh_cost": 104,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 101,
+          "fresh_cost": 101,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 104,
+          "fresh_cost": 104,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 104,
+          "fresh_cost": 104,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "028-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 107,
+          "fresh_cost": 107,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 101,
+          "fresh_cost": 101,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 107,
+          "fresh_cost": 107,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 107,
+          "fresh_cost": 107,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 104,
+          "fresh_cost": 104,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "029-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 102,
+          "fresh_cost": 102,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 105,
+          "fresh_cost": 105,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 99,
+          "fresh_cost": 99,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 99,
+          "fresh_cost": 99,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 96,
+          "fresh_cost": 96,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "029-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 111,
+          "fresh_cost": 111,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 105,
+          "fresh_cost": 105,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 102,
+          "fresh_cost": 102,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 99,
+          "fresh_cost": 99,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 105,
+          "fresh_cost": 105,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "030-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 113,
+          "fresh_cost": 113,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 116,
+          "fresh_cost": 116,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 113,
+          "fresh_cost": 113,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 107,
+          "fresh_cost": 107,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 107,
+          "fresh_cost": 107,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "030-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 110,
+          "fresh_cost": 110,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 107,
+          "fresh_cost": 107,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 110,
+          "fresh_cost": 110,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 110,
+          "fresh_cost": 110,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 113,
+          "fresh_cost": 113,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "031-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 111,
+          "fresh_cost": 111,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 117,
+          "fresh_cost": 117,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 108,
+          "fresh_cost": 108,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 105,
+          "fresh_cost": 105,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 105,
+          "fresh_cost": 105,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "031-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 114,
+          "fresh_cost": 114,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 111,
+          "fresh_cost": 111,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 105,
+          "fresh_cost": 105,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 120,
+          "fresh_cost": 120,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 105,
+          "fresh_cost": 105,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "032-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 118,
+          "fresh_cost": 118,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 109,
+          "fresh_cost": 109,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 109,
+          "fresh_cost": 109,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 112,
+          "fresh_cost": 112,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 118,
+          "fresh_cost": 118,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "032-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 118,
+          "fresh_cost": 118,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 112,
+          "fresh_cost": 112,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 118,
+          "fresh_cost": 118,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 115,
+          "fresh_cost": 115,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 112,
+          "fresh_cost": 112,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "033-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 89,
+          "fresh_cost": 89,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 89,
+          "fresh_cost": 89,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 89,
+          "fresh_cost": 89,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 89,
+          "fresh_cost": 89,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 86,
+          "fresh_cost": 86,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "033-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 86,
+          "fresh_cost": 86,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 89,
+          "fresh_cost": 89,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 89,
+          "fresh_cost": 89,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 89,
+          "fresh_cost": 89,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 86,
+          "fresh_cost": 86,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "034-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 113,
+          "fresh_cost": 113,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 110,
+          "fresh_cost": 110,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 107,
+          "fresh_cost": 107,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 104,
+          "fresh_cost": 104,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 104,
+          "fresh_cost": 104,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "034-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 113,
+          "fresh_cost": 113,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 110,
+          "fresh_cost": 110,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 104,
+          "fresh_cost": 104,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 113,
+          "fresh_cost": 113,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 110,
+          "fresh_cost": 110,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "035-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 111,
+          "fresh_cost": 111,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 105,
+          "fresh_cost": 105,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 105,
+          "fresh_cost": 105,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 105,
+          "fresh_cost": 105,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 114,
+          "fresh_cost": 114,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "035-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 114,
+          "fresh_cost": 114,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 105,
+          "fresh_cost": 105,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 105,
+          "fresh_cost": 105,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 105,
+          "fresh_cost": 105,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 114,
+          "fresh_cost": 114,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "036-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 21,
+          "fresh_cost": 21,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 21,
+          "fresh_cost": 21,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 21,
+          "fresh_cost": 21,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 21,
+          "fresh_cost": 21,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 21,
+          "fresh_cost": 21,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "036-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 21,
+          "fresh_cost": 21,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 21,
+          "fresh_cost": 21,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 21,
+          "fresh_cost": 21,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 21,
+          "fresh_cost": 21,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 21,
+          "fresh_cost": 21,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "037-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 23,
+          "fresh_cost": 23,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 23,
+          "fresh_cost": 23,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 23,
+          "fresh_cost": 23,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 23,
+          "fresh_cost": 23,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 23,
+          "fresh_cost": 23,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "037-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 23,
+          "fresh_cost": 23,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 23,
+          "fresh_cost": 23,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 23,
+          "fresh_cost": 23,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 23,
+          "fresh_cost": 23,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 23,
+          "fresh_cost": 23,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "038-tight",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 28,
+          "fresh_cost": 28,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 28,
+          "fresh_cost": 28,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 28,
+          "fresh_cost": 28,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 28,
+          "fresh_cost": 28,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 28,
+          "fresh_cost": 28,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "038-loose",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 28,
+          "fresh_cost": 28,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 28,
+          "fresh_cost": 28,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 28,
+          "fresh_cost": 28,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 28,
+          "fresh_cost": 28,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 28,
+          "fresh_cost": 28,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "039-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 28,
+          "fresh_cost": 28,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 28,
+          "fresh_cost": 28,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "039-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 28,
+          "fresh_cost": 28,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 28,
+          "fresh_cost": 28,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "040-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "040-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "041-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 29,
+          "fresh_cost": 29,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 29,
+          "fresh_cost": 29,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 29,
+          "fresh_cost": 29,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 29,
+          "fresh_cost": 29,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 29,
+          "fresh_cost": 29,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "041-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 29,
+          "fresh_cost": 29,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 29,
+          "fresh_cost": 29,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 29,
+          "fresh_cost": 29,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 29,
+          "fresh_cost": 29,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 29,
+          "fresh_cost": 29,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "042-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "042-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "043-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 26,
+          "fresh_cost": 26,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 26,
+          "fresh_cost": 26,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 26,
+          "fresh_cost": 26,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 26,
+          "fresh_cost": 26,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 26,
+          "fresh_cost": 26,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "043-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 26,
+          "fresh_cost": 26,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 26,
+          "fresh_cost": 26,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 26,
+          "fresh_cost": 26,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 26,
+          "fresh_cost": 26,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 26,
+          "fresh_cost": 26,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "044-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "044-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 28,
+          "fresh_cost": 28,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 25,
+          "fresh_cost": 25,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "045-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 21,
+          "fresh_cost": 21,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 21,
+          "fresh_cost": 21,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 21,
+          "fresh_cost": 21,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 21,
+          "fresh_cost": 21,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 21,
+          "fresh_cost": 21,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "045-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 21,
+          "fresh_cost": 21,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 21,
+          "fresh_cost": 21,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 21,
+          "fresh_cost": 21,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 21,
+          "fresh_cost": 21,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 21,
+          "fresh_cost": 21,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "046-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 285,
+          "fresh_cost": 285,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 294,
+          "fresh_cost": 294,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 294,
+          "fresh_cost": 294,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 294,
+          "fresh_cost": 294,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 288,
+          "fresh_cost": 288,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "046-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 297,
+          "fresh_cost": 297,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 303,
+          "fresh_cost": 303,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 303,
+          "fresh_cost": 303,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 303,
+          "fresh_cost": 303,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 279,
+          "fresh_cost": 279,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "047-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 259,
+          "fresh_cost": 259,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 256,
+          "fresh_cost": 256,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 262,
+          "fresh_cost": 262,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 274,
+          "fresh_cost": 274,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 253,
+          "fresh_cost": 253,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "047-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 277,
+          "fresh_cost": 277,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 265,
+          "fresh_cost": 265,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 265,
+          "fresh_cost": 265,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 271,
+          "fresh_cost": 271,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 256,
+          "fresh_cost": 256,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "048-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 266,
+          "fresh_cost": 266,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 284,
+          "fresh_cost": 284,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 263,
+          "fresh_cost": 263,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 269,
+          "fresh_cost": 269,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 269,
+          "fresh_cost": 269,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "048-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 293,
+          "fresh_cost": 293,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 305,
+          "fresh_cost": 305,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 269,
+          "fresh_cost": 269,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 266,
+          "fresh_cost": 266,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 254,
+          "fresh_cost": 254,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "049-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 258,
+          "fresh_cost": 258,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 261,
+          "fresh_cost": 261,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 255,
+          "fresh_cost": 255,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 258,
+          "fresh_cost": 258,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 252,
+          "fresh_cost": 252,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "049-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 255,
+          "fresh_cost": 255,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 258,
+          "fresh_cost": 258,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 258,
+          "fresh_cost": 258,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 255,
+          "fresh_cost": 255,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 255,
+          "fresh_cost": 255,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "050-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 293,
+          "fresh_cost": 293,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 278,
+          "fresh_cost": 278,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 281,
+          "fresh_cost": 281,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 278,
+          "fresh_cost": 278,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 278,
+          "fresh_cost": 278,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "050-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 281,
+          "fresh_cost": 281,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 302,
+          "fresh_cost": 302,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 284,
+          "fresh_cost": 284,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 281,
+          "fresh_cost": 281,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 284,
+          "fresh_cost": 284,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "051-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 301,
+          "fresh_cost": 301,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 286,
+          "fresh_cost": 286,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 286,
+          "fresh_cost": 286,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 295,
+          "fresh_cost": 295,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 286,
+          "fresh_cost": 286,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "051-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 289,
+          "fresh_cost": 289,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 292,
+          "fresh_cost": 292,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 286,
+          "fresh_cost": 286,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 301,
+          "fresh_cost": 301,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 283,
+          "fresh_cost": 283,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "052-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 294,
+          "fresh_cost": 294,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 285,
+          "fresh_cost": 285,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 279,
+          "fresh_cost": 279,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 288,
+          "fresh_cost": 288,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 288,
+          "fresh_cost": 288,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "052-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 303,
+          "fresh_cost": 303,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 282,
+          "fresh_cost": 282,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 303,
+          "fresh_cost": 303,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 303,
+          "fresh_cost": 303,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 303,
+          "fresh_cost": 303,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "053-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 263,
+          "fresh_cost": 263,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 251,
+          "fresh_cost": 251,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 251,
+          "fresh_cost": 251,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 260,
+          "fresh_cost": 260,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 254,
+          "fresh_cost": 254,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "053-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 254,
+          "fresh_cost": 254,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 251,
+          "fresh_cost": 251,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 251,
+          "fresh_cost": 251,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 263,
+          "fresh_cost": 263,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 251,
+          "fresh_cost": 251,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "054-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 262,
+          "fresh_cost": 262,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 256,
+          "fresh_cost": 256,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 250,
+          "fresh_cost": 250,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 253,
+          "fresh_cost": 253,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 244,
+          "fresh_cost": 244,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "054-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 271,
+          "fresh_cost": 271,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 271,
+          "fresh_cost": 271,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 262,
+          "fresh_cost": 262,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 259,
+          "fresh_cost": 259,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 250,
+          "fresh_cost": 250,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "055-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 247,
+          "fresh_cost": 247,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 253,
+          "fresh_cost": 253,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 253,
+          "fresh_cost": 253,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 253,
+          "fresh_cost": 253,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 253,
+          "fresh_cost": 253,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "055-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 253,
+          "fresh_cost": 253,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 253,
+          "fresh_cost": 253,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 253,
+          "fresh_cost": 253,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 253,
+          "fresh_cost": 253,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 253,
+          "fresh_cost": 253,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "056-tight",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 27,
+          "fresh_cost": 27,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 27,
+          "fresh_cost": 27,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "056-loose",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "057-tight",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "057-loose",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "058-tight",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "058-loose",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "059-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "059-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "060-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "060-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "061-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 29,
+          "fresh_cost": 29,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 29,
+          "fresh_cost": 29,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 29,
+          "fresh_cost": 29,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 29,
+          "fresh_cost": 29,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 32,
+          "fresh_cost": 32,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "061-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 35,
+          "fresh_cost": 35,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 29,
+          "fresh_cost": 29,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 29,
+          "fresh_cost": 29,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 32,
+          "fresh_cost": 32,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 29,
+          "fresh_cost": 29,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "062-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 45,
+          "fresh_cost": 45,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 45,
+          "fresh_cost": 45,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 45,
+          "fresh_cost": 45,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 45,
+          "fresh_cost": 45,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 45,
+          "fresh_cost": 45,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "062-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 45,
+          "fresh_cost": 45,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 45,
+          "fresh_cost": 45,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 45,
+          "fresh_cost": 45,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 45,
+          "fresh_cost": 45,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 42,
+          "fresh_cost": 42,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "063-tight",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 27,
+          "fresh_cost": 27,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 27,
+          "fresh_cost": 27,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "063-loose",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 24,
+          "fresh_cost": 24,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "064-tight",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 30,
+          "fresh_cost": 30,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 30,
+          "fresh_cost": 30,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 30,
+          "fresh_cost": 30,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 30,
+          "fresh_cost": 30,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 30,
+          "fresh_cost": 30,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "064-loose",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 30,
+          "fresh_cost": 30,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 30,
+          "fresh_cost": 30,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 30,
+          "fresh_cost": 30,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 30,
+          "fresh_cost": 30,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 30,
+          "fresh_cost": 30,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "065-tight",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 48,
+          "fresh_cost": 48,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 48,
+          "fresh_cost": 48,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 45,
+          "fresh_cost": 45,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 45,
+          "fresh_cost": 45,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 45,
+          "fresh_cost": 45,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "065-loose",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 45,
+          "fresh_cost": 45,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 45,
+          "fresh_cost": 45,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 45,
+          "fresh_cost": 45,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 45,
+          "fresh_cost": 45,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 45,
+          "fresh_cost": 45,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "066-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 23,
+          "fresh_cost": 23,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 23,
+          "fresh_cost": 23,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 23,
+          "fresh_cost": 23,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 26,
+          "fresh_cost": 26,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 23,
+          "fresh_cost": 23,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "066-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 26,
+          "fresh_cost": 26,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 26,
+          "fresh_cost": 26,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 26,
+          "fresh_cost": 26,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 26,
+          "fresh_cost": 26,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 23,
+          "fresh_cost": 23,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "067-tight",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 36,
+          "fresh_cost": 36,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 36,
+          "fresh_cost": 36,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 36,
+          "fresh_cost": 36,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 36,
+          "fresh_cost": 36,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 36,
+          "fresh_cost": 36,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "067-loose",
+      "complete_record_equal": true,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 36,
+          "fresh_cost": 36,
+          "qasm_hash_equal": true
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 36,
+          "fresh_cost": 36,
+          "qasm_hash_equal": true
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 36,
+          "fresh_cost": 36,
+          "qasm_hash_equal": true
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 36,
+          "fresh_cost": 36,
+          "qasm_hash_equal": true
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 36,
+          "fresh_cost": 36,
+          "qasm_hash_equal": true
+        }
+      }
+    },
+    {
+      "case": "068-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "068-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 4,
+          "fresh_cost": 4,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "069-tight",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 8,
+          "fresh_cost": 8,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": false
+        }
+      }
+    },
+    {
+      "case": "069-loose",
+      "complete_record_equal": false,
+      "exact_edges_equal": true,
+      "arms": {
+        "literal_seed0": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": false
+        },
+        "canonical_seed0": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": false
+        },
+        "exchange": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": false
+        },
+        "best16": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": false
+        },
+        "cut_optimum": {
+          "partition_equal": true,
+          "saved_cost": 5,
+          "fresh_cost": 5,
+          "qasm_hash_equal": false
+        }
+      }
+    }
+  ],
+  "qualification": "Fresh platform execution is checked independently. Differences remain explicit; saved first outcomes are never rewritten."
+}

@@ -76,6 +76,8 @@ The complete amended run exactly reproduces all 112 previous case records and th
 
 A fresh local run reproduces all 140 case records and all 700 routed-circuit hashes in the same pinned compatibility stack, and passes independent validation again. Cross-platform equality is not established. The separate prospective remote check records differences without replacing first outcomes.
 
+The first Linux CI execution independently validates all 700 fresh routings and reproduces all 140 exact weighted graphs, all 700 selected-arm partitions, all 700 routing costs and both aggregate summaries. Only 160 of 700 routed-QASM hashes and 32 of 140 complete case records match the saved macOS execution. The cause of those body/record differences is not established. This is cost and finite-objective agreement, not circuit-byte or full-record portability. `PORTABILITY.json` binds the receipt to run 49448689201 and its actual research artifact 16837407209.
+
 ## Practical use
 
 The browser workbench compares the saved source, exchange, 16-start and exact-cut layouts. It lets a reader change a draft partition, check exact cut weight and capacity, and export a source-bound review. It does not run Qiskit in the browser or invent routing costs for draft edits.
