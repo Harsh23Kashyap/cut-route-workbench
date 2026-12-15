@@ -1,0 +1,13 @@
+{
+  "files": {
+    "study.py": "665a1f87301710e70eb8386670ae4f50edb7f0768fdc57e6baedf178f3037539",
+    "check_results.py": "af8c1f858838e349e203ba5abc8fb091f6ba64ff6cd587bf759596530e396a8b",
+    "PROTOCOL.md": "fa2559a2bde60d27def208b24a82d0658b27f0a8e44764d55be72ab271ef2973",
+    "PROTOCOL_AMENDMENT_1.md": "25dcf4adc543fafe285149408a661ffe05022dea1513f6fb654bf593b36ccb32",
+    "PROTOCOL_AMENDMENT_2.md": "222489f5a9c42fd4f897d188a716e6ba47b30d52cd119189338cf51007e5d08f",
+    "COHORT.json": "0d190e0c835f9c9a75f76364c38cda31ec41efb3e2c6aabc61fa03e3137735bf",
+    "requirements-lock.txt": "d0e7b8ec3de987867c728edcee1674a65bb2a2e209424f02d13e49638e16694f"
+  },
+  "prior_completed_cases": 112,
+  "prior_outcomes_unanalyzed": true
+}

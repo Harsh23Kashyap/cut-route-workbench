@@ -1,0 +1,60 @@
+name: Verify and publish Cut Route
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: cut-route-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.9'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install pinned compatibility environment
+        run: python -m pip install -r requirements-lock.txt
+      - name: Verify first outcomes and every browser calculation
+        run: |
+          python verify_release.py
+          node check_browser_math.mjs
+      - name: Fresh source execution and independent portability observation
+        env:
+          OMP_NUM_THREADS: '1'
+          OPENBLAS_NUM_THREADS: '1'
+          VECLIB_MAXIMUM_THREADS: '1'
+        run: python reproduce.py
+      - name: Preserve fresh validation receipts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fresh-partition-routing-${{ github.run_attempt }}
+          path: |
+            fresh-run/reproduction.json
+            fresh-run/independent-validation.json
+            fresh-run/execution-status.json
+          if-no-files-found: warn
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          name: github-pages-${{ github.run_attempt }}
+          path: site
+      - name: Wait for artifact metadata
+        run: sleep 10
+      - uses: actions/deploy-pages@v4
+        id: deployment
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}

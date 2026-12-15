@@ -1,0 +1,497 @@
+{
+  "selection": "All archive benchmarks with one qreg and3to9qubits; exact content deduplicated before scoring; lexicographic representative path",
+  "raw_entries": 70,
+  "unique_circuits": 70,
+  "circuits": [
+    {
+      "path": "fpqa-revision-AE/benchmarks/algorithm/adder_n4.qasm",
+      "qubits": 4,
+      "bytes": 310,
+      "sha256": "39eb8e28a8505e5c03bfa2ad2a952e5ee5fb6b62510f524bdde6ff47ed2e2462",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/algorithm/dnn_n8.qasm",
+      "qubits": 8,
+      "bytes": 20164,
+      "sha256": "d4b9ac86c7a0572037394a3a7cac5a991a045e26d68b52ab580ae41c23faf77c",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/algorithm/hhl_n7.qasm",
+      "qubits": 7,
+      "bytes": 14775,
+      "sha256": "1cb4c482324fa6e6f0eb239685a74b74811c59072383c1ee19a9b9f1914d578c",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/algorithm/qpe_n9.qasm",
+      "qubits": 9,
+      "bytes": 2244,
+      "sha256": "4e71fc82aa66235aa245eeba54ad7458c3dce3d2b31f5c51de2b4ff6f5c7ed72",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/algorithm/shor_n5.qasm",
+      "qubits": 5,
+      "bytes": 1259,
+      "sha256": "e59b0ab2d53290847fcc692f79d605fe1950d9616a32bfbea13e6c1908c5d715",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/algorithm/vqe_uccsd_n6.qasm",
+      "qubits": 6,
+      "bytes": 36359,
+      "sha256": "918bdd3d21b544c1b300597db9bc69dbfebadf6c5c67207c98666eb4bf82289f",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g10/i0.qasm",
+      "qubits": 5,
+      "bytes": 4069,
+      "sha256": "848c1a42e66bf658880ad409b12707fd62859ae23040fda7a181b268f1071a89",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g10/i1.qasm",
+      "qubits": 5,
+      "bytes": 3395,
+      "sha256": "7bd7ca86773fbe5e257bc5262ea0d80766e099df1106e21aa0caa3d94692855a",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g10/i2.qasm",
+      "qubits": 5,
+      "bytes": 3711,
+      "sha256": "c10d0e507f3129b9b9a6aa1c5aade63427830a86aac8afa3446f47b33d1596c3",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g10/i3.qasm",
+      "qubits": 5,
+      "bytes": 3834,
+      "sha256": "92641587aa86337348c301aa25900a699d226eb1f756e19da2293f81e364443c",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g10/i4.qasm",
+      "qubits": 5,
+      "bytes": 3766,
+      "sha256": "3b8ff2cd7ec861a54533bbfd482922dff462c3b0c5ef06d4a9190eae527367e5",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g10/i5.qasm",
+      "qubits": 5,
+      "bytes": 3502,
+      "sha256": "0a6410a7ea5f7ea63024fa330f07811472d0dc5bf7011154e4c03b7ed3023518",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g10/i6.qasm",
+      "qubits": 5,
+      "bytes": 3336,
+      "sha256": "43e85217b2a2e24841016e0c15e45ce4b5d27690932e7307af137bdee466e18c",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g10/i7.qasm",
+      "qubits": 5,
+      "bytes": 3851,
+      "sha256": "cd238b94ed21a81838a4543c3214837355419472ac7ff8c7b67d8f6befb12358",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g10/i8.qasm",
+      "qubits": 5,
+      "bytes": 3661,
+      "sha256": "77b4fe33e17384bac44cd121922b4e18dc6c135d521858021e66c158addd2dc6",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g10/i9.qasm",
+      "qubits": 5,
+      "bytes": 4174,
+      "sha256": "34744a9327d4a242db8ed7d2a4b205c457f9ead33d9ae68f5cc8f9fdb0c9a4a3",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g2/i0.qasm",
+      "qubits": 5,
+      "bytes": 892,
+      "sha256": "1ee20df5c07b065ddd27e83a5748c195b6f62c29c7974e2f1330ca3c13627015",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g2/i1.qasm",
+      "qubits": 5,
+      "bytes": 910,
+      "sha256": "1befccd1ca1a9c8004b31455b12e7b9bf341784c8c92ff2624c38231a68b57b1",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g2/i2.qasm",
+      "qubits": 5,
+      "bytes": 779,
+      "sha256": "6d0a209ba074672a617ae2a35cd578adcd6173351bbcedd0d970cc712aca7af7",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g2/i3.qasm",
+      "qubits": 5,
+      "bytes": 749,
+      "sha256": "4a0fe85fcdc5553a22115533eb589feabc441ea30ec3c0330d897c20234c68a6",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g2/i4.qasm",
+      "qubits": 5,
+      "bytes": 768,
+      "sha256": "bde721835083a6bd48b4819617d5f06fe778b5dbef73410ff3017e685257b04d",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g2/i5.qasm",
+      "qubits": 5,
+      "bytes": 849,
+      "sha256": "4298ca6d9875f81583cb8dcc6a493dc9c2cfc80f09bd4b898f38efbf11699c4e",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g2/i6.qasm",
+      "qubits": 5,
+      "bytes": 755,
+      "sha256": "26e4041edc2c4342d58d44f9eff57d69e8fe17b5b29ccd830450bad74a34c558",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g2/i7.qasm",
+      "qubits": 5,
+      "bytes": 801,
+      "sha256": "e6e802066eb14819b8ac00616aa219543108090ee7e58cdccfe422305b54ad5e",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g2/i8.qasm",
+      "qubits": 5,
+      "bytes": 927,
+      "sha256": "84ae13a55fdcbedf734442d099a741ebc209365a28486146ec7a1409589a5d53",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g2/i9.qasm",
+      "qubits": 5,
+      "bytes": 1065,
+      "sha256": "c83e29b6a96acd014899d5db9b7d180712aaa7c085e9a458275c73341290805a",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g20/i0.qasm",
+      "qubits": 5,
+      "bytes": 5977,
+      "sha256": "f79e6695d5afb1e9788b9e9c7dd2b2bd0eae5bde2649a86102aad9b8527d31a2",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g20/i1.qasm",
+      "qubits": 5,
+      "bytes": 5796,
+      "sha256": "c89d413b49c778f516e2477f53915cdaea58624b57ea5d999028a42b6d6a4b46",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g20/i2.qasm",
+      "qubits": 5,
+      "bytes": 6047,
+      "sha256": "7d5ca851af2a0337245a3933a147b4af76a342c31820d90562e03309a842a483",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g20/i3.qasm",
+      "qubits": 5,
+      "bytes": 5660,
+      "sha256": "3443a26129362c4161464ada923bb69fe427d1c0f388ddfc65bc8d89273bab7d",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g20/i4.qasm",
+      "qubits": 5,
+      "bytes": 5886,
+      "sha256": "a010a7ee45f94d3fac2c0de62ba8dbaa9be74eabc3353cf99e7e37bc9a2a0669",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g20/i5.qasm",
+      "qubits": 5,
+      "bytes": 5751,
+      "sha256": "cb09f6c71fc3ed24a475834ad4cc98a7d74efd1117745cc1d57f871acb29a44b",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g20/i6.qasm",
+      "qubits": 5,
+      "bytes": 5841,
+      "sha256": "9aac469c83952da662a812711d8e71e4e20c0ee2af818273fb5ab62c9d443f8a",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g20/i7.qasm",
+      "qubits": 5,
+      "bytes": 5895,
+      "sha256": "8fdb8f6e3e25f21447f697714cf785ca99ad766aad7a7f9b0eee27333e7c4127",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g20/i8.qasm",
+      "qubits": 5,
+      "bytes": 5822,
+      "sha256": "2a42a304cbcec0bf6b5ee958460cb56f5c15a1ce45cdfef5dd8a1556d4a75538",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g20/i9.qasm",
+      "qubits": 5,
+      "bytes": 5738,
+      "sha256": "ce1ea606d3fca8855494c62e5444895f508546e0858239da82c2fda2378a9bfd",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g5/i0.qasm",
+      "qubits": 5,
+      "bytes": 2009,
+      "sha256": "3c8db71c6af47efcf22973401e89e5b0b507b431f9e48c56dae915fafce7da3f",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g5/i1.qasm",
+      "qubits": 5,
+      "bytes": 1802,
+      "sha256": "732762bdfcc48356f7cdcf7a81b80af83ea49169cff69a8fbe49a07c2b9bbf79",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g5/i2.qasm",
+      "qubits": 5,
+      "bytes": 1900,
+      "sha256": "d786e76affff86075ef3e6db040a0c86c2718f0756f94608643c4923402b0cf5",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g5/i3.qasm",
+      "qubits": 5,
+      "bytes": 1986,
+      "sha256": "e7bb63c9bc8cb443347b4e66be734a08baf5b2e69052db0086885da0b5bc2f7f",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g5/i4.qasm",
+      "qubits": 5,
+      "bytes": 2002,
+      "sha256": "2a0a4da5fdf9f57a7090037115802cd579b0cad5bbada5b5c7d22086e53cfca2",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g5/i5.qasm",
+      "qubits": 5,
+      "bytes": 1955,
+      "sha256": "f80409340a9d454fd6984b7e2c5e0ab0589d5e7ab3c915d3de3b588e87507cf9",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g5/i6.qasm",
+      "qubits": 5,
+      "bytes": 1979,
+      "sha256": "ae9956c2848da27a76974a4b7f38ffb5e7bc059f929c0aa2f19cad142d6048d1",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g5/i7.qasm",
+      "qubits": 5,
+      "bytes": 2062,
+      "sha256": "1c7186988bb14baeec2c079ab84da8fea9121969c6a6e09b51d8f20e784d512f",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g5/i8.qasm",
+      "qubits": 5,
+      "bytes": 2061,
+      "sha256": "9347c142d085dd41a4fb493a15f81da6cf1a0d40f5c8a371723541bb4b1f84a3",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g5/i9.qasm",
+      "qubits": 5,
+      "bytes": 2051,
+      "sha256": "3f3b97e5d21c2d82e7d3525289f28653dcb75e93b744d7618df6b3c67f208542",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g50/i0.qasm",
+      "qubits": 5,
+      "bytes": 14785,
+      "sha256": "730d2205a7db4b220171332ef583c5be337d9eae44f13ef461713e30a01752ab",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g50/i1.qasm",
+      "qubits": 5,
+      "bytes": 14354,
+      "sha256": "ffd79921d91255d1a72c2ff894d5c3198d9a89e752de37a984ab32db712a2f17",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g50/i2.qasm",
+      "qubits": 5,
+      "bytes": 14391,
+      "sha256": "dfbad5d20724552a3a5023399c5b2857f460966108838dafc62195c3256a88af",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g50/i3.qasm",
+      "qubits": 5,
+      "bytes": 14927,
+      "sha256": "3330712ee67a5bb6916014a002ea4502d6708147af7239ce95a9ab9c79af189e",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g50/i4.qasm",
+      "qubits": 5,
+      "bytes": 14789,
+      "sha256": "f5a4c55442d4cb8dc39ba2ae77f4fc7b6a56c2f42b4c2087e9cc0917c2beb4ed",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g50/i5.qasm",
+      "qubits": 5,
+      "bytes": 15058,
+      "sha256": "68827d5976322932259d03f73286dbe3fe95e2a51d6609e052da3657d071819b",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g50/i6.qasm",
+      "qubits": 5,
+      "bytes": 14491,
+      "sha256": "22f94c264990634fd589ae23638b8228009f5cd8e00dea4f425978148d9ae7a3",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g50/i7.qasm",
+      "qubits": 5,
+      "bytes": 14427,
+      "sha256": "4136b60602164e1715359eb88728895cd026bbe23050eb7de9ad9e37508ddc97",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g50/i8.qasm",
+      "qubits": 5,
+      "bytes": 14771,
+      "sha256": "ae1947f8bd661e2689d528ca6574b84b5572a2baca8f36b7452e4b297f8a635e",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/arbitrary/rand/q5_g50/i9.qasm",
+      "qubits": 5,
+      "bytes": 14231,
+      "sha256": "4caef0620087a71de001a266deba7c1ef0eee2bd63d7c997d985ac4f6c562154",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/supermarq/supermarq_bit_code_n5.qasm",
+      "qubits": 9,
+      "bytes": 1591,
+      "sha256": "bc57155ec94ee24228d4793f74a5b52578b2b76107c151517adafd7192248ddf",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/supermarq/supermarq_ghz_n5.qasm",
+      "qubits": 5,
+      "bytes": 449,
+      "sha256": "c15b2f62397d17340cfca1d0df5c2dacbb4ea45ea7f3916d751eeba60e9f93fe",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/supermarq/supermarq_ghz_n6.qasm",
+      "qubits": 6,
+      "bytes": 502,
+      "sha256": "f9a08546db9aa1f790229e7398701f8d81c36411cc122a7bfe50c4d051fe6917",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/supermarq/supermarq_hamiltonian_simulation_n5.qasm",
+      "qubits": 5,
+      "bytes": 744,
+      "sha256": "b7e897ccc3d5c30ed1644f40f78c1d7c155bb6e671579c920da269b4f21c8466",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/supermarq/supermarq_hamiltonian_simulation_n6.qasm",
+      "qubits": 6,
+      "bytes": 864,
+      "sha256": "b53e8419bc3bb9dd7ae5b49fd603f1cd956310d5f935704b097c29c634286746",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/supermarq/supermarq_mermin_bell_n5.qasm",
+      "qubits": 5,
+      "bytes": 783,
+      "sha256": "b7c04c8ccf16d7d02e445c4e29242e26be1b5f5fca6647ff0447a2cec76af6ca",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/supermarq/supermarq_mermin_bell_n6.qasm",
+      "qubits": 6,
+      "bytes": 960,
+      "sha256": "f328214cf9531fcbda8a13b5db3b4991c7fc1b3c6d8513e95e7ef4f2e2d1bc81",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/supermarq/supermarq_phase_code_n5.qasm",
+      "qubits": 9,
+      "bytes": 2103,
+      "sha256": "8142622e2b628b73aa75114e9d77558f3bf064b7b6f20b755b5a688ac7d98058",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/supermarq/supermarq_qaoa_fermionic_swap_proxy_n5.qasm",
+      "qubits": 5,
+      "bytes": 1231,
+      "sha256": "601ac38bccc877ae31336939153857541d95e46032a1c1ac67593188c17f51be",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/supermarq/supermarq_qaoa_fermionic_swap_proxy_n6.qasm",
+      "qubits": 6,
+      "bytes": 1656,
+      "sha256": "24caa90c9615d60ab4df154b9978f7e8800b8248d9827a8b714a041117a27973",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/supermarq/supermarq_qaoa_vanilla_proxy_n5.qasm",
+      "qubits": 5,
+      "bytes": 1098,
+      "sha256": "1379f9060190e52c670801968ec2cc0828ecaae594bf133d47ec0478db7dc489",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/supermarq/supermarq_qaoa_vanilla_proxy_n6.qasm",
+      "qubits": 6,
+      "bytes": 1444,
+      "sha256": "86fd387cf9924c8b964f3653481e94fac47b5134e8f2df10c785e2bf6b990d5f",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/supermarq/supermarq_vqe_proxy_n5.qasm",
+      "qubits": 5,
+      "bytes": 959,
+      "sha256": "816dbf22453ffb056cc4570276b088d5b889774916c3d0b3fdb8585005c95934",
+      "aliases": []
+    },
+    {
+      "path": "fpqa-revision-AE/benchmarks/supermarq/supermarq_vqe_proxy_n6.qasm",
+      "qubits": 6,
+      "bytes": 1117,
+      "sha256": "d7ef6f76a18eac2d1453e770ff0dad1d66f132a3bd1306ce2a1c80107aa68b18",
+      "aliases": []
+    }
+  ]
+}

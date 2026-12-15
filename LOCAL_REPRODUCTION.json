@@ -1,0 +1,8 @@
+{
+  "state": "passed",
+  "case_records_equal": 140,
+  "route_qasm_hashes_equal": 700,
+  "all_source_seed_layouts_and_exact_objectives_equal": true,
+  "environment": "same pinned macOS compatibility stack",
+  "cross_platform_claim": false
+}

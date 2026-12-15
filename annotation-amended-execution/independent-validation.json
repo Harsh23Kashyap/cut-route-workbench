@@ -1,0 +1,29 @@
+{
+  "state": "passed",
+  "cases": 140,
+  "saved_routings_independently_checked": 700,
+  "feasible_partitions_independently_enumerated": 100416,
+  "summary": {
+    "tight": {
+      "circuits": 70,
+      "mean_fractional_cz_equivalent_reduction": 0.028911864278011876,
+      "exact_mean": "182468413425392207/6311195005303188000",
+      "counts": {
+        "tied": 47,
+        "improved": 19,
+        "regressed": 4
+      }
+    },
+    "loose": {
+      "circuits": 70,
+      "mean_fractional_cz_equivalent_reduction": 0.004484713416882042,
+      "exact_mean": "180784697086932012118823841/40311315413465370003719990000",
+      "counts": {
+        "tied": 49,
+        "improved": 14,
+        "regressed": 7
+      }
+    }
+  },
+  "scope": "Finite partition and abstract symbolic SWAP-routing audit. Not full Atomique or physical fidelity."
+}

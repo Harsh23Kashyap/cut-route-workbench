@@ -1,0 +1,14 @@
+dill==0.4.1
+mpmath==1.3.0
+numpy==1.23.5
+ply==3.11
+psutil==7.2.2
+python-dateutil==3.0.0
+qiskit-terra==0.23.3
+rustworkx==0.17.1
+scipy==1.13.1
+six==1.17.0
+stevedore==5.5.0
+symengine==0.14.1
+sympy==1.14.0
+tzdata==2026.6

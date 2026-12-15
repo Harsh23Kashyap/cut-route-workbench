@@ -1,0 +1,12 @@
+{
+  "files": {
+    "study.py": "3fade0c68b1bf82f1cf7cd29aa34dc3ccabb54cd2559176c87d5f9275ae2a3dc",
+    "check_results.py": "99a1d6554da08873148f4574df040a128b2d6511ced6eb98aae6081f2b2b215f",
+    "PROTOCOL.md": "fa2559a2bde60d27def208b24a82d0658b27f0a8e44764d55be72ab271ef2973",
+    "COHORT.json": "0d190e0c835f9c9a75f76364c38cda31ec41efb3e2c6aabc61fa03e3137735bf",
+    "requirements-lock.txt": "d0e7b8ec3de987867c728edcee1674a65bb2a2e209424f02d13e49638e16694f",
+    "PROTOCOL_AMENDMENT_1.md": "25dcf4adc543fafe285149408a661ffe05022dea1513f6fb654bf593b36ccb32"
+  },
+  "first_attempt": "first-execution",
+  "first_completed_cases": 0
+}

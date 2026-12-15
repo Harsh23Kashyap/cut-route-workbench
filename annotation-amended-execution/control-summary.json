@@ -1,0 +1,66 @@
+{
+  "tight": {
+    "literal_seed0": {
+      "lower_routing_cost": 8,
+      "equal": 50,
+      "higher_routing_cost": 12,
+      "total_absolute_cz_equivalent_difference": -39
+    },
+    "exchange": {
+      "lower_routing_cost": 19,
+      "equal": 47,
+      "higher_routing_cost": 4,
+      "total_absolute_cz_equivalent_difference": 93
+    },
+    "best16": {
+      "lower_routing_cost": 20,
+      "equal": 43,
+      "higher_routing_cost": 7,
+      "total_absolute_cz_equivalent_difference": 57
+    },
+    "cut_optimum": {
+      "lower_routing_cost": 24,
+      "equal": 37,
+      "higher_routing_cost": 9,
+      "total_absolute_cz_equivalent_difference": 93
+    },
+    "exchange_cut_improved": 33,
+    "best16_versus_exchange_cut": {
+      "best16_higher": 6,
+      "equal": 64,
+      "exchange_higher": 0
+    }
+  },
+  "loose": {
+    "literal_seed0": {
+      "lower_routing_cost": 7,
+      "equal": 44,
+      "higher_routing_cost": 19,
+      "total_absolute_cz_equivalent_difference": -51
+    },
+    "exchange": {
+      "lower_routing_cost": 14,
+      "equal": 49,
+      "higher_routing_cost": 7,
+      "total_absolute_cz_equivalent_difference": 72
+    },
+    "best16": {
+      "lower_routing_cost": 12,
+      "equal": 45,
+      "higher_routing_cost": 13,
+      "total_absolute_cz_equivalent_difference": 24
+    },
+    "cut_optimum": {
+      "lower_routing_cost": 18,
+      "equal": 46,
+      "higher_routing_cost": 6,
+      "total_absolute_cz_equivalent_difference": 135
+    },
+    "exchange_cut_improved": 27,
+    "best16_versus_exchange_cut": {
+      "best16_higher": 6,
+      "equal": 64,
+      "exchange_higher": 0
+    }
+  }
+}

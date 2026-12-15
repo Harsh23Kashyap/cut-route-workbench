@@ -1,0 +1,7 @@
+{
+  "state": "passed",
+  "saved_arm_scores_checked": 700,
+  "all_exact_integer_objectives_match": true,
+  "invalid_input_and_capacity_guards": true,
+  "draft_route_cost_never_invented": true
+}
